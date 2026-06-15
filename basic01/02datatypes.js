@@ -7,10 +7,10 @@ console.log(3
     +
      3) // code readability should be high
 
-console.log("Hitesh")
+console.log("Gagan Puskar")
 
 
-let name = "hitesh"
+let name = "Gagan Puskar"
 let age = 18
 let isLoggedIn = false
 let state;
